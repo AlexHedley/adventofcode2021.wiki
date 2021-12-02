@@ -1,0 +1,3 @@
+- [Setup](https://github.com/AlexHedley/adventofcode2021/wiki/Setup-Haskell)
+- [Run](https://github.com/AlexHedley/adventofcode2021/wiki/Run-Haskell)
+- [Test](https://github.com/AlexHedley/adventofcode2021/wiki/Test-Haskell)
