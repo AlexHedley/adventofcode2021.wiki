@@ -18,3 +18,30 @@ Hit control-x to quit.
 Enter “Y” to save the modified buffer.  
 That’s it!  To test it, in new terminal window, type:  
 `echo $PATH`
+
+---
+
+`cabal init`
+
+`mkdir test`
+
+`cd test`
+
+`touch tests.hs`
+
+Add your tests.
+
+Update `.cabal`
+
+```cabal
+Test-Suite test
+  type:                exitcode-stdio-1.0
+  hs-source-dirs:      test
+                       .
+  default-language:    Haskell2010
+  main-is:             tests.hs
+  other-modules:       
+  build-depends:       base >=4.14 && <4.15, HUnit
+```
+
+`cabal test`
