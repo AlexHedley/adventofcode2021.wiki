@@ -2,3 +2,4 @@
   - [Setup](Setup-Haskell)
   - [Run](Run-Haskell)
   - [Test](Test-Haskell)
+  - [VSCode Extension](https://github.com/AlexHedley/adventofcode2021/wiki/Haskell---VSCode)
