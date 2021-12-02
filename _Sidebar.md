@@ -1,4 +1,4 @@
-[Home](/)
+[Home](wiki)
 
 - [Haskell](Haskell)
   - [Setup](Setup-Haskell)
