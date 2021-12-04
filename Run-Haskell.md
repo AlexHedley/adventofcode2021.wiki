@@ -29,3 +29,5 @@ $ ghc -o hello hello.hs
 $ ./hello
 Hello, World!
 ```
+
+`cabal repl` will start `ghci` with the necessary packages.
